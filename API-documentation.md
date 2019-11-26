@@ -18,7 +18,7 @@ circularNext(index, array)
 
 **Explanation**
 
-Equivalent to `circularN(index, 1, array)`. Given an `array` and a current `index`, find what the `index` would be if it were increased by 1. This function will wrap the offset around the array, such that a call to `circularPrev(2, [1,2,3])` would produce `0`.
+Equivalent to `circularN(index, 1, array)`. Given an `array` and a current `index`, find what the `index` would be if it were increased by 1. This function will wrap the offset around the array, such that a call to `circularNext(2, [1,2,3])` would produce `0`.
 
 ### `circularPrev`
 
